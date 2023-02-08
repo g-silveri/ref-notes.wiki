@@ -1,0 +1,3 @@
+PuTTY is a terminal emulator which supports several protocols and provides a command-line interface to a remote system.  
+When you use PuTTY to connect to a remote system, the interface you interact with is determined by the shell running on the remote system.  
+In other words, the commands you use in PuTTY depend on the operating system of the remote system you are connecting to, not on PuTTY itself.
