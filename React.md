@@ -1,0 +1,1 @@
+npx create-next-app@latest my-nextjs-app --use-npm --eslint --tailwind --typescript --help --example "https://github.com/vercel/next-learn/tree/master/basics/learn-starter"
