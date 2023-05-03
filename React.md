@@ -8,7 +8,7 @@
 
 3. When working with Redux and React, you will want to install and use React Redux (react-redux) to get it working better with React. [#](https://stackoverflow.com/a/67451143/11104449)
 
-- `npm install @reduxjs/toolkit react-redux`
+- `npm install @reduxjs/toolkit react-redux` [#](https://redux-toolkit.js.org/tutorials/quick-start#install-redux-toolkit-and-react-redux)
 
 4. Install [SCSS](https://sass-lang.com/install) support for Create Next App.
 
