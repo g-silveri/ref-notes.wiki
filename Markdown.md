@@ -20,7 +20,7 @@ Wiki navigation
 ## Titles
 
 - Capitalize *only* the sentence's first letter and proper nouns, according to the [CMOS](https://www.chicagomanualofstyle.org/home.html) [sentence style](https://txwes.libguides.com/c.php?g=571755&p=6310521). [#](https://capitalizemytitle.com/style/Chicago/)
-- Use *italics* for emphasis and title citations. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
+- Use *italics* for emphasis. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
 - No period.
 
 
@@ -33,7 +33,7 @@ Wiki navigation
 
 ## Unordered lists
 
-Prefer colloquial style, no period. []()
+Prefer colloquial style. []()
 
 - First level **(-)**
   + Second level **(+)**
