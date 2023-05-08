@@ -4,7 +4,17 @@
 
 2. Create a new **React** app using **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
 
-- `npx create-next-app@latest <my-app> --example with-typescript`
+- `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react @types/react-dom @types/node && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm install @reduxjs/toolkit react-redux`
+
+
+- `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm`
+
+- `npm i -D typescript@latest`
+- `npm i -D @types/react @types/react-dom @types/node`
+- `npx tsc@latest`
+
+- `npm i -D tailwindcss@latest`
+- `npx tailwindcss@latest init`
 
 3. When working with **Redux** and **React**, you will want to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
 
