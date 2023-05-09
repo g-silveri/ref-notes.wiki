@@ -1,24 +1,26 @@
 ## Steps to create a *React* app boilerplate using *Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*
 
-### Complete script
--   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react @types/react-dom @types/node && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm install @reduxjs/toolkit@latest react-redux@latest`
+### Complete command
+-   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm install @reduxjs/toolkit@latest react-redux@latest && npm i -g sass`
 
-1.  Download and install the latest version of **Node.js** from the [official website](https://nodejs.org/en/).
+1.  Download and install the *latest* version of **Node.js** from the [official website](https://nodejs.org/en/).
 2.  Create a new **React** app using **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
 -   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm` [#](https://nextjs.org/docs/app/api-reference/create-next-app#non-interactive)
 3.  Install other dependencies.
     1.  [**TypeScript**](https://github.com/vercel/next.js/tree/canary/examples/with-typescript#notes)
         - `npm i -D typescript@latest`
-        - `npm i -D @types/react @types/react-dom @types/node`
+        - `npm i -D @types/react@latest @types/react-dom@latest @types/node@latest`
         - `npx tsc@latest` [#](https://stackoverflow.com/a/54053816/11104449)
     2.  [**Tailwind CSS**](https://tailwindcss.com/docs/guides/create-react-app)
         - `npm i -D tailwindcss@latest`
-        - `npx tailwindcss@latest init` or `npx tailwindcss@latest init -p` (for a minimal configuration file)
+        - `npx tailwindcss@latest init` or `npx tailwindcss@latest init -p` (for a *minimal* configuration file)
+    3.  [**ESLint**](https://eslint.org/)
+        - `npx eslint@latest --g`
 4.  When working with **Redux** and **React**, you will want to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
 -   In the terminal, navigate to the project folder (`cd <my-app>`).
 -   `npm i @reduxjs/toolkit@latest react-redux@latest` [#](https://redux-toolkit.js.org/tutorials/quick-start#install-redux-toolkit-and-react-redux)
 5.  Install **[SCSS](https://sass-lang.com/)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**.
--   `npm i -g sass` ([alternative installation methods](https://sass-lang.com/install))
+-   `npm i -g sass` ([installation methods list](https://sass-lang.com/install))
 6.  Create a basic folder structure.
 -   In the src folder of your project, create a new folder named components.
 -   Inside the components folder, create a new folder for each component you want to create (e.g. Header, Footer, Portfolio, etc.).
@@ -41,4 +43,5 @@
 
 
 
-Refer to [npm]()
+Cross-references
+-   [npm](https://github.com/g-silveri/ref-notes/wiki/npm)
