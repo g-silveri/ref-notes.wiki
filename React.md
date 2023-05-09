@@ -1,43 +1,45 @@
 ## Steps to create a React app using Next.js and Redux Toolkit
 
-1. Download and install the latest version of **Node.js** from the [official website](https://nodejs.org/en/).
+1.  Download and install the latest version of **Node.js** from the [official website](https://nodejs.org/en/).
 
-2. Create a new **React** app using **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
+2.  Create a new **React** app using **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
 
-- `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react @types/react-dom @types/node && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm install @reduxjs/toolkit react-redux`
+-   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react @types/react-dom @types/node && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm install @reduxjs/toolkit react-redux`
 
+-   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm`
 
-- `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm`
+3.  Install all other dependencies.
+    1.  **TypeScript**
+        - `npm i -D typescript@latest` [#](https://github.com/vercel/next.js/tree/canary/examples/with-typescript#notes)
+        - `npm i -D @types/react @types/react-dom @types/node`
+        - `npx tsc@latest`
 
-- `npm i -D typescript@latest`
-- `npm i -D @types/react @types/react-dom @types/node`
-- `npx tsc@latest`
+    2.  **Tailwind CSS**
+-   `npm i -D tailwindcss@latest`
+-   `npx tailwindcss@latest init` or `npx tailwindcss@latest init -p` (for a minimal configuration file)
 
-- `npm i -D tailwindcss@latest`
-- `npx tailwindcss@latest init`
+4.  When working with **Redux** and **React**, you will want to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
 
-3. When working with **Redux** and **React**, you will want to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
+-   In the terminal, navigate to the project folder (`cd <my-app>`).
+-   `npm install @reduxjs/toolkit react-redux` [#](https://redux-toolkit.js.org/tutorials/quick-start#install-redux-toolkit-and-react-redux)
 
-- In the terminal, navigate to the project folder (`cd <my-app>`).
-- `npm install @reduxjs/toolkit react-redux` [#](https://redux-toolkit.js.org/tutorials/quick-start#install-redux-toolkit-and-react-redux)
+5.  Install **[SCSS](https://sass-lang.com/install)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**.
 
-4. Install **[SCSS](https://sass-lang.com/install)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**.
+-   `npm install -g sass`
 
-- `npm install -g sass`
-
-5. Create a basic folder structure.
+6.  Create a basic folder structure.
 
 - In the src folder of your project, create a new folder named components.
 - Inside the components folder, create a new folder for each component you want to create (e.g. Header, Footer, Portfolio, etc.).
 
-6. Create your first component.
+7.  Create your first component.
 
 - Inside one of your component folders (e.g. Header), create a new file named Header.js
 - Add the necessary React and Redux imports at the top of the file
 - Create a functional component that returns some JSX (e.g. a header element)
 - Export the component using export default Header
 
-7. Add Redux state management
+8.  Add Redux state management
 
 - In the src folder, create a new folder named redux
 - Inside the redux folder, create a new file named store.js
@@ -45,7 +47,7 @@
 - Add a reducer function to handle state changes (this can be a simple function that returns an initial state)
 - Wrap your app component with the Provider component from React-Redux, passing in the Redux store as a prop
 
-8. Add SCSS styling
+9.  Add SCSS styling
 
 - Inside a component folder (e.g. Header), create a new file named Header.scss
 - Write your SCSS styling rules in this file
