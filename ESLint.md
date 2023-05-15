@@ -1,0 +1,1 @@
+[Configuration](https://dev.to/suchintan/reacttypescripteslint-prettier-full-setup-p7j)
