@@ -5,7 +5,7 @@
 
 1.  Download and install the *latest* version of **Node.js** from the [official website](https://nodejs.org/en/).
 2.  Create a new **React** app using **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
--   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm` [#](https://nextjs.org/docs/app/api-reference/create-next-app#non-interactive)
+-   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm` [#](https://nextjs.org/docs/app/api-reference/create-next-app#non-interactive) · [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/)
 3.  Install base dependencies.
     1.  [**TypeScript**](https://github.com/vercel/next.js/tree/canary/examples/with-typescript#notes)
         - `npm i -D typescript@latest`
