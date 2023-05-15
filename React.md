@@ -1,4 +1,4 @@
-## Steps to create a *React* app boilerplate using the most currently relevant technologies (*Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*)
+## Steps to create a *React* app boilerplate using some of the most currently relevant technologies (*Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*)
 
 ### Complete command
 -   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm install @reduxjs/toolkit@latest react-redux@latest && npm i -g sass`
