@@ -1,4 +1,4 @@
-## Steps to create a *React* app boilerplate using *Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*
+## Steps to create a *React* app boilerplate using the most currently relevant technologies (*Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*)
 
 ### Complete command
 -   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm install @reduxjs/toolkit@latest react-redux@latest && npm i -g sass`
@@ -17,6 +17,7 @@
     3.  [**ESLint**](https://eslint.org/) & [**Prettier**](https://prettier.io/)
         - `npm i -D eslint@latest prettier@latest eslint-config-prettier@latest` [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897594_66694306) · [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897952_66694306) · [#](https://prettier.io/docs/en/install.html#eslint-and-other-linters) · [#](https://www.imaginarycloud.com/blog/how-to-configure-eslint-prettier-in-react/)
         - `npx eslint --init` (not needed as **Next.js** ships with an **ESLint** config file by default) [#]()
+
         **NOTE:** The `npm init @eslint/config` quick start command that allows you to install and configure **ESLint** is *not* used because **Next.js** already ships with its own **ESLint** config file by default.
 4.  When working with **Redux** and **React**, you will want to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
 -   In the terminal, navigate to the project folder (`cd <my-app>`).
@@ -45,5 +46,5 @@
 
 
 
-Cross-references
+Cross-references/backlinks
 -   [npm](https://github.com/g-silveri/ref-notes/wiki/npm)
