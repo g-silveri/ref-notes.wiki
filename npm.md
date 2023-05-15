@@ -1,3 +1,10 @@
+## npm vs npx
+
+The command `npm` is used to download **JavaScript** packages from [Node Package Manager](https://www.npmjs.com/), and `npx` is used to execute JavaScript packages downloaded this way. [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/)
+
+## `npm-init` vs `npx`
+
+
 ## Command Line Flags
 
 [List](https://docs.npmjs.com/cli/v9/using-npm/config)
