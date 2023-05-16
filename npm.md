@@ -1,11 +1,11 @@
 ## Symbol conventions in programming documentation
 
-The following symbols are examples of common notation used in programming and command syntax to convey specific meanings or indicate placeholders.<br>
+The following symbols are examples of recurring notation used in programming and command syntax to convey specific meanings or indicate placeholders.<br>
 Their usage helps to clarify the structure of the command and distinguish between required and optional elements.
 
 -   `< >` (*angle brackets* or *chevrons*) typically stand for required placeholders or variables. They signify the need to replace the placeholder with an appropriate value or argument. For example, `<command>` refers to the actual command you want to run, and in a function signature, you might encounter `<parameter>` indicating that you must provide the name of a parameter.
 -   `[ ]` (*square brackets*) usually denote optional items or parameters. For instance, `[options]` and `[arguments]` represent parts of the command that can be omitted if not necessary.
--   `|` (*pipe symbol*) is occasionally used in documentation to present a choice. It allows you to select one option from multiple possibilities. For example, `command1 | command2` provides the option to use either `command1` *or* `command2`.
+-   `|` (*pipe symbol*) is occasionally used in documentation to depict alternatives. It allows you to select one option from multiple possibilities. For example, `command1 | command2` provides the option to use either `command1` *or* `command2`.
 -   `...` (*ellipsis*) often indicates the possibility of having additional items or parameters in a given context. For instance, `[arguments...]` allows for multiple arguments, and the ellipsis suggests that any number of those can be provided.
 
 
