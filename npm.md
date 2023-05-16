@@ -1,10 +1,12 @@
 ## npm vs npx
 
-The command `npm` is used to download **JavaScript** packages from [Node Package Manager](https://www.npmjs.com/), and `npx` is used to execute JavaScript packages downloaded this way. [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/) · [#](https://www.freecodecamp.org/news/npm-vs-npx-whats-the-difference/)
+The command `npm` is used to download **JavaScript** packages from [Node Package Manager](https://www.npmjs.com/), and `npx` is used to execute **JavaScript** packages downloaded this way.<br>
+The command `npm i` is used to install **JavaScript** packages as project dependencies while `npx` is suitable for running one-time commands or scripts. [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/) · [#](https://www.freecodecamp.org/news/npm-vs-npx-whats-the-difference/)
 
-## `npm-init` vs `npx`
+## `npm init` vs `npx`
 
-[#](https://docs.npmjs.com/cli/v9/commands/npm-init) · [#](https://stackoverflow.com/a/74382277/11104449)
+Using `npx`, you can directly run a package's executable without the need for a global installation. On the other hand, `npm init` is used to initialize a new **Node.js** project and generate a `package.json` file.<br>
+The "create-" prefix is specific to certain packages or templates, such as `create-react-app` or `create-next-app`, which provide a streamlined way to initialize new projects. [#](https://docs.npmjs.com/cli/v9/commands/npm-init) · [#](https://stackoverflow.com/a/74382277/11104449)
 
 ## Command Line Flags
 
