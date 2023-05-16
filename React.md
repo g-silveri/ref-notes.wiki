@@ -1,7 +1,7 @@
 ## Steps to create a *React* app boilerplate using some of the most currently relevant technologies (*Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*)
 
 ### Complete command
--   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm install @reduxjs/toolkit@latest react-redux@latest && npm i -g sass`
+-   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm i -D eslint@latest prettier@latest eslint-config-prettier@latest && npm install @reduxjs/toolkit@latest react-redux@latest && npm i -g sass@latest`
 
 1.  Download and install the *latest* version of **Node.js** from the [official website](https://nodejs.org/en/).
 2.  Create a new **React** app using **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
@@ -16,14 +16,13 @@
         - `npx tailwindcss@latest init` (not needed as **Next.js** ships with a **Tailwind CSS** config file by default)
     3.  [**ESLint**](https://eslint.org/) & [**Prettier**](https://prettier.io/)
         - `npm i -D eslint@latest prettier@latest eslint-config-prettier@latest` [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897594_66694306) · [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897952_66694306) · [#](https://prettier.io/docs/en/install.html#eslint-and-other-linters) · [#](https://www.imaginarycloud.com/blog/how-to-configure-eslint-prettier-in-react/)
-        - `npx eslint --init` (not needed as **Next.js** ships with an **ESLint** config file by default) [#]()
 
-        **NOTE:** The `npm init @eslint/config` quick start command that allows you to install and configure **ESLint** is *not* used because **Next.js** already ships with its own **ESLint** config file by default.
-4.  When working with **Redux** and **React**, you will want to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
+        **NOTE:** *Neither* the `npx eslint --init` initializer command *nor* the `npm init @eslint/config` quick start one that allows you to install and configure **ESLint** should be used in this context as **Next.js** already ships with its own **ESLint** config file by default.
+4.  When working with **Redux** and **React**, you *will want* to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
 -   In the terminal, navigate to the project folder (`cd <my-app>`).
 -   `npm i @reduxjs/toolkit@latest react-redux@latest` [#](https://redux-toolkit.js.org/tutorials/quick-start#install-redux-toolkit-and-react-redux)
 5.  Install **[SCSS](https://sass-lang.com/)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**.
--   `npm i -g sass` ([installation methods list](https://sass-lang.com/install))
+-   `npm i -g sass@latest` ([installation methods list](https://sass-lang.com/install))
 6.  Create a basic folder structure.
 -   In the src folder of your project, create a new folder named components.
 -   Inside the components folder, create a new folder for each component you want to create (e.g. Header, Footer, Portfolio, etc.).
