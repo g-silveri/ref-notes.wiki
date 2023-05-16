@@ -11,13 +11,21 @@ Their usage helps to clarify the structure of the command and distinguish betwee
 
 ## Structure
 
-When writing a CLI command, the order of the options and arguments can be important, and it follows a specific syntax. The general structure of a CLI command is:
+When writing a CLI command, the order of the options and arguments can be important, and it follows a specific syntax.<br>
+The general structure of a CLI command is:
 
 ```
 <command> [options] [arguments]
 <command> [<package-spec>]
-<command> <@scope>`
+<command> <@scope>
+<command> [flags] [package-spec] [project-name]
 ```
+
+Where:
+<command> stands for the CLI command
+[flags] are parameters
+[package-spec] is the package name specifier [#](https://docs.npmjs.com/cli/v8/using-npm/package-spec)
+[project-name] can optionally quickly define a custom installation name
 
 
 ## npm vs npx
