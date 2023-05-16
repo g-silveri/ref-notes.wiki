@@ -9,7 +9,7 @@ Wiki navigation
 - US or GB English?
 - Prefer colloquial language.
 - In general, follow [The Chicago Manual of Style](https://www.chicagomanualofstyle.org/home.html). [#](https://subjectguides.library.american.edu/c.php?g=175008&p=1154150)
-- Use *italics* for emphasis and title citations. [#](https://intelligentediting.com/blog/you-want-italics-where-14-places-the-chicago-manual-of-style-asks-for-italics/)
+- Use *italics* for emphasis and title citations (delimiters not included). [#](https://intelligentediting.com/blog/you-want-italics-where-14-places-the-chicago-manual-of-style-asks-for-italics/)
 - Boldface proper nouns (personal preference), and terms in description lists.
 - Drop the apostrophe in proper names (often corporate names) that do not use one or where there is clearly no possessive meaning. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/#comment-13243)
 - Spell out the words followed by the acronym in parentheses and then use the acronym for later references. [#](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Abbreviations/faq0009.html)
@@ -20,7 +20,7 @@ Wiki navigation
 ## Titles
 
 - Capitalize *only* the sentence's first letter and proper nouns, according to the [CMOS](https://www.chicagomanualofstyle.org/home.html) [sentence style](https://txwes.libguides.com/c.php?g=571755&p=6310521). [#](https://capitalizemytitle.com/style/Chicago/)
-- Use *italics* for emphasis. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
+- Use *italics* for emphasis (delimiters not included). [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
 - No period.
 
 
