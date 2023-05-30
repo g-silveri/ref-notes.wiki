@@ -11,28 +11,22 @@ Their usage helps to clarify the structure of the command and distinguish betwee
 
 ## Structure
 
-When writing a CLI command, the order of the components can be important and should follow a specific format.<br>
+When writing a CLI command, the order of the components can be important and should follow a determined format.<br>
 The general structure of a CLI command is:
 
-```
-<command> [options] [arguments]
-<command> [<package-spec>]
-<command> <@scope>
-<command> [flags] [package-spec] [project-name]
-```
+`npm/npx <command> [options] [arguments]`
 
 Where:
-<command> stands for the CLI command
-[flags] are parameters
-[package-spec] is the package name specifier [#](https://docs.npmjs.com/cli/v8/using-npm/package-spec)
-[project-name] can optionally quickly define a custom installation name
+-   `<command>` stands for the CLI command. [#](https://docs.npmjs.com/cli/v9/commands)
+-   `[options]` are its flags/parameters. [#](https://docs.npmjs.com/cli/v9/using-npm/config#shorthands-and-other-cli-niceties)
+-   `[arguments]` represent additional values that the command requires, such as in `npm install --global [package-spec] [project-name]`. [#](https://docs.npmjs.com/cli/v8/using-npm/package-spec#description) · [#](https://docs.npmjs.com/cli/v8/using-npm/package-spec#package-name)
 
 
 ## npm vs npx
 
-The command `npm` is used to download **JavaScript** packages from [Node Package Manager](https://www.npmjs.com/), and `npx` is used to execute **JavaScript** packages downloaded this way.
+The command `npm` is used to *download* **JavaScript** packages from [Node Package Manager](https://www.npmjs.com/), and `npx` is used to execute **JavaScript** packages downloaded this way.
 
-The command `npm i` is used to install **JavaScript** packages as project dependencies while `npx` is suitable for running one-time commands or scripts. [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/) · [#](https://www.freecodecamp.org/news/npm-vs-npx-whats-the-difference/)
+The command `npm i` is used to *install* **JavaScript** packages as project dependencies while `npx` is suitable for running one-time commands or scripts. [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/) · [#](https://www.freecodecamp.org/news/npm-vs-npx-whats-the-difference/)
 
 
 ## `npm init` vs `npx`
