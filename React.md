@@ -3,7 +3,7 @@
 ### Complete command
 
 ```
-npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app> && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm i -D eslint@latest prettier@latest eslint-config-prettier@latest && npm install @reduxjs/toolkit@latest react-redux@latest && npm i -g sass@latest
+npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app> && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm i -D eslint@latest prettier@latest eslint-config-prettier@latest && npm i @reduxjs/toolkit@latest react-redux@latest && npm i -g sass@latest
 ```
 
 ***
@@ -15,14 +15,14 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 -   `npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app>` [#](https://nextjs.org/docs/app/api-reference/create-next-app#non-interactive) · [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/)
 3.  Install base dependencies.
     1.  [**TypeScript**](https://github.com/vercel/next.js/tree/canary/examples/with-typescript#notes)
-        - `npm i -D typescript@latest`
-        - `npm i -D @types/react@latest @types/react-dom@latest @types/node@latest`
-        - `npx tsc@latest` [#](https://stackoverflow.com/a/54053816/11104449)
+        -   `npm i -D typescript@latest`
+        -   `npm i -D @types/react@latest @types/react-dom@latest @types/node@latest`
+        -   `npx tsc@latest` [#](https://stackoverflow.com/a/54053816/11104449)
     2.  [**Tailwind CSS**](https://tailwindcss.com/docs/guides/create-react-app)
-        - `npm i -D tailwindcss@latest`
-        - `npx tailwindcss@latest init` (not needed as **Next.js** ships with a **Tailwind CSS** config file by default)
+        -   `npm i -D tailwindcss@latest`
+        -   `npx tailwindcss@latest init` (not needed as **Next.js** ships with a **Tailwind CSS** config file by default)
     3.  [**ESLint**](https://eslint.org/) & [**Prettier**](https://prettier.io/)
-        - `npm i -D eslint@latest prettier@latest eslint-config-prettier@latest` [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897594_66694306) · [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897952_66694306) · [#](https://prettier.io/docs/en/install.html#eslint-and-other-linters) · [#](https://www.imaginarycloud.com/blog/how-to-configure-eslint-prettier-in-react/)
+        -   `npm i -D eslint@latest prettier@latest eslint-config-prettier@latest` [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897594_66694306) · [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897952_66694306) · [#](https://prettier.io/docs/en/install.html#eslint-and-other-linters) · [#](https://www.imaginarycloud.com/blog/how-to-configure-eslint-prettier-in-react/)
 
         **NOTE:** *Neither* the `npx eslint --init` initializer command *nor* the `npm init @eslint/config` quick start one that allows you to install and configure **ESLint** should be used in this context as **Next.js** already ships with its own **ESLint** config file by default.
 4.  When working with **Redux** and **React**, you *will want* to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
