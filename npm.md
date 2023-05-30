@@ -3,8 +3,8 @@
 The following recurring notations are commonly employed in programming and command syntax to convey precise meanings or exemplify placeholders.<br>
 Their usage helps to clarify the structure of the command and distinguish between required and optional elements.
 
--   `< >` (*angle brackets* or *chevrons*) — typically represent *required* placeholders or variables, indicating the need to replace them with appropriate values or arguments. For example, `<command>` refers to the actual command you want to run.
--   `[ ]` (*square brackets*) — usually denote optional items or parameters. For instance, `[options]` and `[arguments]` represent parts of the command that can be omitted if not necessary.
+-   `<>` (*angle brackets* or *chevrons*) — typically represent *required* placeholders or variables, indicating the need to replace them with appropriate values or arguments. For example, `<command>` refers to the actual command you want to run.
+-   `[]` (*square brackets*) — usually denote optional items or parameters. For instance, `[options]` and `[arguments]` represent parts of the command that can be omitted if not necessary.
 -   `|` (*pipe symbol*) — is occasionally used in documentation to show alternatives. It allows you to choose one option from multiple possibilities. For example, `command1 | command2` provides the choice to use either `command1` *or* `command2`.
 -   `...` (*ellipsis*) — often indicates the possibility of additional items or parameters in a given context. For instance, `[arguments...]` allows for multiple arguments, and the ellipsis suggests that any number of those can be provided.
 
