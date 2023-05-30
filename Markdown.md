@@ -26,15 +26,15 @@ Wiki navigation
 
 ## Line breaks/empty lines
 
+- No (0) lines between list items.
 - One (1) line between paragraphs within the same topic.
 - Two (2) lines between topics.
-- No (0) lines between list items.
 
 
 ## Unordered lists
 
-Prefer colloquial style. []()
+Prefer colloquial style. Add a period only to longer articulated sentences. [#]()
 
-- First level **(-)**
-  + Second level **(+)**
-    * Third level **(*)**
+-   First level **(-)**
+    +   Second level **(+)**
+        * Third level **(*)**
