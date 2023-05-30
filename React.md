@@ -54,3 +54,7 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 
 Cross-references/backlinks
 -   [npm](https://github.com/g-silveri/ref-notes/wiki/npm)
+-   [React](https://github.com/g-silveri/ref-notes/wiki/React)
+-   [Redux](https://github.com/g-silveri/ref-notes/wiki/Redux)
+-   [ESLint](https://github.com/g-silveri/ref-notes/wiki/ESLint)
+-   [Markdown](https://github.com/g-silveri/ref-notes/wiki/Markdown)
