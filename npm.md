@@ -19,10 +19,10 @@ The general structure of a CLI command is:
 Where:
 -   `<command>` stands for the CLI command. [#](https://docs.npmjs.com/cli/v9/commands)
 -   `[options]` are its flags/parameters. [#](https://docs.npmjs.com/cli/v9/using-npm/config#shorthands-and-other-cli-niceties)
--   `[arguments]` represent additional values that the command requires, such as in `npm install --global [package-spec] [project-name]`. [#](https://docs.npmjs.com/cli/v8/using-npm/package-spec#description) · [#](https://docs.npmjs.com/cli/v8/using-npm/package-spec#package-name)
+-   `[arguments]` represent additional values that the command requires, such as in `npm install --global [package-spec] [project-name]`. [#](https://docs.npmjs.com/cli/v9/using-npm/package-spec#description) · [#](https://docs.npmjs.com/cli/v9/using-npm/package-spec#package-name) · [#](https://docs.npmjs.com/cli/v9/using-npm/scope)
 
 
-## npm vs npx
+## `npm` vs `npx`
 
 The command `npm` is used to *download* **JavaScript** packages from [Node Package Manager](https://www.npmjs.com/), and `npx` is used to execute **JavaScript** packages downloaded this way.
 
