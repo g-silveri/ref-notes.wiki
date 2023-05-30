@@ -1,11 +1,18 @@
-## Steps to create a *React* app boilerplate using some of the most currently relevant technologies (*Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*)
+## Create a *React* app boilerplate using some of the most currently relevant technologies (*Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*)
 
 ### Complete command
--   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm i -D eslint@latest prettier@latest eslint-config-prettier@latest && npm install @reduxjs/toolkit@latest react-redux@latest && npm i -g sass@latest`
+
+```
+npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app> && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm i -D eslint@latest prettier@latest eslint-config-prettier@latest && npm install @reduxjs/toolkit@latest react-redux@latest && npm i -g sass@latest
+```
+
+***
+
+### Steps
 
 1.  Download and install the *latest* version of **Node.js** from the [official website](https://nodejs.org/en/).
 2.  Create a new **React** app using **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
--   `npx create-next-app@latest <my-app> --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm` [#](https://nextjs.org/docs/app/api-reference/create-next-app#non-interactive) · [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/)
+-   `npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app>` [#](https://nextjs.org/docs/app/api-reference/create-next-app#non-interactive) · [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/)
 3.  Install base dependencies.
     1.  [**TypeScript**](https://github.com/vercel/next.js/tree/canary/examples/with-typescript#notes)
         - `npm i -D typescript@latest`
