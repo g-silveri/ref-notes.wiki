@@ -1,1 +1,1 @@
-[Configuration](https://dev.to/suchintan/reacttypescripteslint-prettier-full-setup-p7j) [list](https://github.com/dustinspecker/awesome-eslint#contents)
+[Configuration](https://dev.to/suchintan/reacttypescripteslint-prettier-full-setup-p7j) [list](https://github.com/dustinspecker/awesome-eslint#configs-by-well-known-companiesorganizations)
