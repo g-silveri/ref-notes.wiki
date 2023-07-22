@@ -1,4 +1,4 @@
-### References: [Google's Styleguide](https://google.github.io/styleguide/docguide/style.html) · [The Markdown Guide](https://www.markdownguide.org/cheat-sheet/)
+### References: [Google's Styleguide](https://google.github.io/styleguide/docguide/style.html) · [The Markdown Guide](https://www.markdownguide.org/cheat-sheet/) · [John MacFarlane's CommonMark Spec](https://spec.commonmark.org/current/)
 
 Wiki navbar
 
@@ -10,8 +10,8 @@ Wiki navbar
 -   Use *italics* for emphasis and title citations (delimiters not included). [#](https://intelligentediting.com/blog/you-want-italics-where-14-places-the-chicago-manual-of-style-asks-for-italics/)
 -   Boldface proper nouns, and terms in description lists (delimiters not included) — personal preference.
 -   Drop the apostrophe in proper names (often corporate names) that do not use one or where there is clearly no possessive meaning. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/#comment-13243)
--   Spell out the words followed by the acronym in parentheses and then use the acronym for later references. [#](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Abbreviations/faq0009.html)
--   Quotations?
+-   Spell out the words followed by the acronym in parentheses, and then use the acronym for later references. [#](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Abbreviations/faq0009.html)
+-   Quotations/citations?
 -   Em dash?
 
 
@@ -19,19 +19,26 @@ Wiki navbar
 
 - Capitalize *only* the sentence's first letter and proper nouns, according to the [CMOS](https://www.chicagomanualofstyle.org/home.html) [sentence style](https://txwes.libguides.com/c.php?g=571755&p=6310521). [#](https://capitalizemytitle.com/style/Chicago/)
 - Use *italics* for emphasis (delimiters not included). [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
+- Prefer spacing after #.
 - No period.
 
 
-## Line breaks/empty lines
+## Line breaks
 
-- No (0) lines between list items.
-- One (1) line between paragraphs within the same topic.
-- Two (2) lines between topics.
+- For compatibility and readability, use the `<br>` HTML tag at the end of the line. [#](https://www.markdownguide.org/basic-syntax/#line-break-best-practices)
 
 
-## Unordered lists
+## Empty lines
 
-Prefer colloquial style and finish items with a period. [#](https://google.github.io/styleguide/docguide/style.html#lists)
+- **No (0) lines** between list items.
+- **One (1) line** between titles and content blocks (paragraphs, lists etc.) within the same topic. [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
+- **Two (2) lines** between topics.
+
+
+## Lists
+
+Prefer colloquial style. Finish items with a period. [#](https://google.github.io/styleguide/docguide/style.html#lists)<br>
+Indent wrapped text according to the nesting level for consistency. [#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing)
 
 -   First level (**-**)
     +   Second level (**+**)
