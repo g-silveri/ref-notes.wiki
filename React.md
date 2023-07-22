@@ -1,3 +1,5 @@
+# Creating a *React* app
+
 ## Create a *React* app boilerplate using some of the most currently relevant technologies (*Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*)
 
 ### Complete command
@@ -29,7 +31,7 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 4.  When working with **Redux** and **React**, you *will want* to install and use **React Redux** (`react-redux`) to get it working better with **React**. [#](https://stackoverflow.com/a/67451143/11104449)
 -   In the terminal, navigate to the project folder (`cd <my-app>`).
 -   `npm i @reduxjs/toolkit@latest react-redux@latest` [#](https://redux-toolkit.js.org/tutorials/quick-start#install-redux-toolkit-and-react-redux)
-5.  Install **[SCSS](https://sass-lang.com/)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**.
+5.  Install **[Sass](https://sass-lang.com/)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**.
 -   `npm i -g sass@latest` ([installation methods list](https://sass-lang.com/install))
 6.  Create a basic folder structure.
 -   In the src folder of your project, create a new folder named components.
@@ -45,14 +47,17 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 -   Import the createStore function from Redux and create a new store object
 -   Add a reducer function to handle state changes (this can be a simple function that returns an initial state)
 -   Wrap your app component with the Provider component from React-Redux, passing in the Redux store as a prop
-9.  Add SCSS styling
+9.  Add Sass styling
 -   Inside a component folder (e.g. Header), create a new file named Header.scss
--   Write your SCSS styling rules in this file
--   Import the SCSS file into your component file using import './Header.scss'
--   The SCSS styles will be automatically compiled into CSS by Create React App
+-   Write your Sass styling rules in this file
+-   Import the Sass file into your component file using import './Header.scss'
+-   The Sass styles will be automatically compiled into CSS by Create React App
 
 
-## Related topics:
+***
+
+
+### Related topics:
 -   [ESLint](https://github.com/g-silveri/ref-notes/wiki/ESLint)
 -   [Markdown](https://github.com/g-silveri/ref-notes/wiki/Markdown)
 -   [npm](https://github.com/g-silveri/ref-notes/wiki/npm)
