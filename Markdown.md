@@ -9,17 +9,18 @@ Wiki navbar
 -   In general, follow [The Chicago Manual of Style](https://www.chicagomanualofstyle.org/home.html). [#](https://subjectguides.library.american.edu/c.php?g=175008&p=1154150)
 -   Use *italics* for emphasis and title citations (delimiters not included). [#](https://intelligentediting.com/blog/you-want-italics-where-14-places-the-chicago-manual-of-style-asks-for-italics/)
 -   Boldface proper nouns, and terms in description lists (delimiters not included) — personal preference.
--   Drop the apostrophe in proper names (often corporate names) that do not use one or where there is clearly no possessive meaning. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/#comment-13243)
+-   "Drop the apostrophe in proper names (often corporate names) that do not use one or where there is clearly no possessive meaning." [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/#comment-13243)
 -   Spell out the words followed by the acronym in parentheses, and then use the acronym for later references. [#](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Abbreviations/faq0009.html)
--   Quotations/citations?
+-   About quotations: "Place the quote in quotation marks." [#](https://liu.cwp.libguides.com/c.php?g=45846&p=291625)
 -   Em dash?
 
 
-## Titles
+## Block titles
 
 - Capitalize *only* the sentence's first letter and proper nouns, according to the [CMOS](https://www.chicagomanualofstyle.org/home.html) [sentence style](https://txwes.libguides.com/c.php?g=571755&p=6310521). [#](https://capitalizemytitle.com/style/Chicago/)
-- Use *italics* for emphasis (delimiters not included). [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
-- Prefer spacing after #.
+- Use *italics* for emphasis and title citations (delimiters not included) — personal preference. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
+- Prefer spacing after "#". [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
+- No boldface.
 - No period.
 
 
@@ -37,7 +38,7 @@ Wiki navbar
 
 ## Lists
 
-Prefer colloquial style. Finish items with a period. [#](https://google.github.io/styleguide/docguide/style.html#lists)<br>
+Prefer colloquial style: "If each listed item has complete sentences within it, then you will place a period at the end of each list item." [#](https://pressbooks.bccampus.ca/technicalwriting/chapter/lists/) · [#](https://google.github.io/styleguide/docguide/style.html#lists)<br>
 Indent wrapped text according to the nesting level for consistency. [#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing)
 
 -   First level (**-**)
