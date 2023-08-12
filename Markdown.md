@@ -1,10 +1,12 @@
-### References: [Google's Styleguide](https://google.github.io/styleguide/docguide/style.html) · [The Markdown Guide](https://www.markdownguide.org/cheat-sheet/) · [John MacFarlane's CommonMark Spec](https://spec.commonmark.org/current/)
+# Writing style guide
+
+References: [Google's Styleguide](https://google.github.io/styleguide/docguide/style.html) · [The Markdown Guide](https://www.markdownguide.org/cheat-sheet/) · [John MacFarlane's CommonMark Spec](https://spec.commonmark.org/current/)
 
 Wiki navbar
 
-## Writing guide
+## Overview
 
--   US or GB English?
+-   US English.
 -   Prefer colloquial language.
 -   In general, follow [The Chicago Manual of Style](https://www.chicagomanualofstyle.org/home.html). [#](https://subjectguides.library.american.edu/c.php?g=175008&p=1154150)
 -   Use *italics* for emphasis and title citations (delimiters not included). [#](https://intelligentediting.com/blog/you-want-italics-where-14-places-the-chicago-manual-of-style-asks-for-italics/)
@@ -12,7 +14,7 @@ Wiki navbar
 -   "Drop the apostrophe in proper names (often corporate names) that do not use one or where there is clearly no possessive meaning." [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/#comment-13243)
 -   Spell out the words followed by the acronym in parentheses, and then use the acronym for later references. [#](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Abbreviations/faq0009.html)
 -   About quotations: "Place the quote in quotation marks." [#](https://liu.cwp.libguides.com/c.php?g=45846&p=291625)
--   Em dash?
+-   Em dash/en dash space?
 
 
 ## Block titles
@@ -26,7 +28,7 @@ Wiki navbar
 
 ## Line breaks
 
-- For compatibility and readability, use the `<br>` HTML tag at the end of the line. [#](https://www.markdownguide.org/basic-syntax/#line-break-best-practices)
+- For the sake of compatibility and readability, use the `<br>` HTML tag at the end of the line. [#](https://www.markdownguide.org/basic-syntax/#line-break-best-practices)
 
 
 ## Empty lines
@@ -38,8 +40,8 @@ Wiki navbar
 
 ## Lists
 
-Prefer colloquial style: "If each listed item has complete sentences within it, then you will place a period at the end of each list item." [#](https://pressbooks.bccampus.ca/technicalwriting/chapter/lists/) · [#](https://google.github.io/styleguide/docguide/style.html#lists)<br>
-Indent wrapped text according to the nesting level for consistency. [#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing)
+Indent wrapped text according to the nesting level for consistency ([#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing)) and prefer colloquial style:<br>
+"If each listed item has complete sentences within it, then you will place a period at the end of each list item." [#](https://pressbooks.bccampus.ca/technicalwriting/chapter/lists/) · [#](https://google.github.io/styleguide/docguide/style.html#lists)
 
 -   First level (**-**)
     +   Second level (**+**)
