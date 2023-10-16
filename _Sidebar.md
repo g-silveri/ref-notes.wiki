@@ -5,5 +5,5 @@
 
 -   Backend
 
--   Resources/Tools
+-   Resources
     -   [Instagram Display API](./wiki/Instagram-Display-API)
