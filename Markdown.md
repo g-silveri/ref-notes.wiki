@@ -21,7 +21,7 @@ Wiki navbar
 
 - Capitalize *only* the sentence's first letter and proper nouns, according to the [CMOS](https://www.chicagomanualofstyle.org/home.html) [sentence style](https://txwes.libguides.com/c.php?g=571755&p=6310521). [#](https://capitalizemytitle.com/style/Chicago/)
 - Use *italics* for emphasis and title citations (delimiters not included) — personal preference. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
-- Prefer spacing after "#". [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
+- "Prefer spacing after '#' and newlines before and after." [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
 - No boldface.
 - No period.
 
