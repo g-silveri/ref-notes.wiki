@@ -1,6 +1,6 @@
 # Creating a *React* app
 
-## Create a *React* app boilerplate using some of the most currently relevant technologies (*Next.js*, *TypeScript*, *Tailwind CSS*, *ESLint*, *Sass* and *Redux Toolkit*)
+## Make a boilerplate using some of the most currently relevant technologies (*TypeScript*, *Sass*, *Tailwind CSS*, *ESLint*, *React*, *Next.js*, and *Redux Toolkit*)
 
 ### Complete command
 
