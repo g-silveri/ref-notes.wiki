@@ -40,7 +40,7 @@ Wiki navbar
 
 ## Lists
 
-Indent wrapped text according to the nesting level for consistency ([#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing)) and prefer colloquial style:<br>
+Indent wrapped text according to the nesting level for consistency ([#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing)) and prefer the colloquial style:<br>
 "If each listed item has complete sentences within it, then you will place a period at the end of each list item." [#](https://pressbooks.bccampus.ca/technicalwriting/chapter/lists/) · [#](https://google.github.io/styleguide/docguide/style.html#lists)
 
 -   First level (**-**)
