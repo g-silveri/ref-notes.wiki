@@ -28,7 +28,7 @@ Wiki navbar
 
 ## Line breaks
 
-- For the sake of compatibility and readability, use the `<br>` HTML tag at the end of the line. [#](https://www.markdownguide.org/basic-syntax/#line-break-best-practices)
+- For the sake of compatibility and readability, use the `<br>` HTML tag at the end of the line (*omit the self-closing slash*). [#](https://www.markdownguide.org/basic-syntax/#line-break-best-practices)
 
 
 ## Empty lines
