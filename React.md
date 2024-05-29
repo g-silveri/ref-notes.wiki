@@ -41,17 +41,17 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 -   Add the necessary React and Redux imports at the top of the file
 -   Create a functional component that returns some JSX (e.g. a header element)
 -   Export the component using export default Header
-8.  Add Redux state management
--   In the src folder, create a new folder named redux
--   Inside the redux folder, create a new file named store.js
--   Import the createStore function from Redux and create a new store object
--   Add a reducer function to handle state changes (this can be a simple function that returns an initial state)
--   Wrap your app component with the Provider component from React-Redux, passing in the Redux store as a prop
-9.  Add Sass styling
--   Inside a component folder (e.g. Header), create a new file named Header.scss
--   Write your Sass styling rules in this file
--   Import the Sass file into your component file using import './Header.scss'
--   The Sass styles will be automatically compiled into CSS by Create React App
+8.  Add **Redux** state management
+-   In the `src` folder, create a new folder named `redux`.
+-   Inside the `redux` folder, create a new file named `store.js`
+-   Import the `createStore` function from **Redux** and create a new store object.
+-   Add a `reducer` function to handle state changes (this can be a simple function that returns an initial state).
+-   Wrap your app component with the `Provider` component from **React-Redux**, passing in the **Redux** store as a `prop`.
+9.  Add **Sass** styling
+-   Inside a component folder (e.g., `Header`), create a new file named `Header.scss`
+-   Write your **Sass** styling rules in this file
+-   Import the **Sass** file into your component file using import `./Header.scss`
+-   The **Sass** styles will be automatically compiled into CSS by `Create React App`
 
 
 ***
