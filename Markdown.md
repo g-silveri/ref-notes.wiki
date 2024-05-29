@@ -26,6 +26,11 @@ Wiki navbar
 - No period.
 
 
+## Grammar
+
+[#](https://cmosshoptalk.com/2023/04/11/i-e-e-g-etc/)
+
+
 ## Line breaks
 
 - For the sake of compatibility and readability, use the `<br>` HTML tag at the end of the line (*omit the self-closing slash*). [#](https://www.markdownguide.org/basic-syntax/#line-break-best-practices)
