@@ -10,17 +10,17 @@ Wiki navbar
 -   Prefer colloquial language.
 -   In general, follow [The Chicago Manual of Style](https://www.chicagomanualofstyle.org/home.html). [#](https://subjectguides.library.american.edu/c.php?g=175008&p=1154150)
 -   Use *italics* for emphasis and title citations (*delimiters not included*). [#](https://intelligentediting.com/blog/you-want-italics-where-14-places-the-chicago-manual-of-style-asks-for-italics/)
--   Boldface proper nouns, and terms in description lists (delimiters not included) — personal preference.
+-   **Boldface** proper nouns, and terms in description lists (*delimiters not included*) — <ins>personal preference</ins>.
 -   "Drop the apostrophe in proper names (often corporate names) that do not use one or where there is clearly no possessive meaning." [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/#comment-13243)
 -   Spell out the words followed by the acronym in parentheses, and then use the acronym for later references. [#](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Abbreviations/faq0009.html)
 -   About quotations: "Place the quote in quotation marks." [#](https://liu.cwp.libguides.com/c.php?g=45846&p=291625)
--   Em dash/en dash space?
+-   Include spaces around em/en dashes — <ins>personal preference</ins>.
 
 
 ## Block titles
 
 - Capitalize *only* the sentence's first letter and proper nouns, according to the [CMOS](https://www.chicagomanualofstyle.org/home.html) [sentence style](https://txwes.libguides.com/c.php?g=571755&p=6310521). [#](https://capitalizemytitle.com/style/Chicago/)
-- Use *italics* for emphasis and title citations (delimiters not included) — personal preference. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
+- Use *italics* for emphasis and title citations (*delimiters not included*) — <ins>personal preference</ins>. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
 - "Prefer spacing after `#` and newlines before and after." [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
 - No boldface.
 - No period.
