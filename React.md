@@ -5,7 +5,15 @@
 ### Complete command
 
 ```
-npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app> && npm i -D typescript@latest && npm i -D @types/react@latest @types/react-dom@latest @types/node@latest && npx tsc@latest && npm i -D tailwindcss@latest && npx tailwindcss@latest init && npm i -D eslint@latest eslint-config-eslint@latest prettier@latest eslint-config-prettier@latest && npm i @reduxjs/toolkit@latest react-redux@latest && npm i -g sass@latest
+npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app> &&
+npm i -D typescript@latest &&
+npm i -D @types/react@latest @types/react-dom@latest @types/node@latest &&
+npx tsc@latest &&
+npm i -D tailwindcss@latest &&
+npx tailwindcss@latest init &&
+npm i -D eslint@latest eslint-config-eslint@latest prettier@latest eslint-config-prettier@latest &&
+npm i @reduxjs/toolkit@latest react-redux@latest &&
+npm i -g sass@latest
 ```
 
 ***
