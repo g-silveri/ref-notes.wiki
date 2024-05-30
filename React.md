@@ -13,9 +13,11 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 ### Steps
 
 1.  Download and install the *latest* version of **Node.js** from the [official website](https://nodejs.org/en/).
+
 2.  Create a new app using the full-stack **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)** **React** framework. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
 -   `npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app>` [#](https://nextjs.org/docs/app/api-reference/create-next-app#non-interactive) · [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/)
-3.  Install base dependencies.
+
+3.  Install base dependencies:
     1.  [**TypeScript**](https://github.com/vercel/next.js/tree/canary/examples/with-typescript#notes)
         -   `npm i -D typescript@latest`
         -   `npm i -D @types/react@latest @types/react-dom@latest @types/node@latest`
@@ -28,30 +30,36 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 
         **NOTE¹:** *Neither* the `npx eslint --init` initializer command *nor* the `npm init @eslint/config` quick start one that allows you to install and configure **ESLint** should be used in this context as **Next.js** already ships with its own **ESLint** config file by default.<br>
         **NOTE²:** The [**eslint-config-prettier**](https://github.com/prettier/eslint-config-prettier) lets you use your favorite shareable config without letting its stylistic choices get in the way when using **Prettier**. Notice that this config *only* turns rules *off*, so it only makes sense using it together with some other config.
-4.  "When working with **Redux** and **React**, you *will want* to install and use **React Redux** (`react-redux`) to get it working better with **React**." [#](https://stackoverflow.com/a/67451143/11104449)
+
+4.  "When working with **Redux** and **React**, you *will want* to install and use **React Redux** (`react-redux`) to get it working better with **React**.": [#](https://stackoverflow.com/a/67451143/11104449)
 -   In the terminal, navigate to the project folder (`cd <my-app>`).
 -   `npm i @reduxjs/toolkit@latest react-redux@latest` [#](https://redux-toolkit.js.org/tutorials/quick-start#install-redux-toolkit-and-react-redux)
-5.  Install **[Sass](https://sass-lang.com/)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**.
+
+5.  Install **[Sass](https://sass-lang.com/)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**:
 -   `npm i -g sass@latest` ([installation methods list](https://sass-lang.com/install))
-6.  Create a basic folder structure.
+
+6.  Create a basic folder structure:
 -   In the `src` folder of your project, create a new folder named components.
 -   Inside the components folder, create a new folder for each component you want to create (e.g., `Header`, `Footer`, `Portfolio`).
-7.  Create your first (component)[https://react.dev/reference/react-dom/components].
+
+7.  Create your first (component)[https://react.dev/reference/react-dom/components]:
 -   Inside one of your component folders (e.g., `Header`), create a new file named `Header.js`.
 -   Add the necessary **React** and **Redux** imports at the top of the file.
 -   Create a functional component that returns some JSX (e.g., a header element).
 -   Export the component using export default `Header`.
-8.  Add **Redux** state management
+
+8.  Add **Redux** state management:
 -   In the `src` folder, create a new folder named `redux`.
--   Inside the `redux` folder, create a new file named `store.js`
+-   Inside the `redux` folder, create a new file named `store.js`.
 -   Import the `createStore` function from **Redux** and create a new store object.
--   Add a `reducer` function to handle state changes (this can be a simple function that returns an initial state).
--   Wrap your app component with the `Provider` component from **React-Redux**, passing in the **Redux** store as a `prop`.
-9.  Add **Sass** styling
--   Inside a component folder (e.g., `Header`), create a new file named `Header.scss`
--   Write your **Sass** styling rules in this file
--   Import the **Sass** file into your component file using import `./Header.scss`
--   The **Sass** styles will be automatically compiled into CSS by `Create Next App`
+-   Add a reducer function to handle state changes (this can be a simple function that returns an initial state).
+-   Wrap your app component with the `Provider` component from **React-Redux**, passing in the **Redux** store as a prop.
+
+9.  Add **Sass** styling:
+-   Inside a component folder (e.g., `Header`), create a new file named `Header.scss`.
+-   Write your **Sass** styling rules in this file.
+-   Import the **Sass** file into your component file using import `./Header.scss`.
+-   The **Sass** styles will be automatically compiled into CSS by `Create Next App`.
 
 
 ***
