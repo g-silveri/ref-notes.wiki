@@ -18,6 +18,17 @@ npm i -g sass@latest
 
 ***
 
+### Table of contents
+
+- [Node.js](./#1)
+- [Base dependencies](./#2)
+- [Redux](./#3)
+- [Features](./#4)
+- [Folder structure](./#5)
+- [Component](./#6)
+- [State management](./#7)
+- [Sass](./#8)
+
 ### Steps
 
 1.  Download and install the *latest* version of **Node.js** from the [official website](https://nodejs.org/en/).
@@ -30,10 +41,10 @@ npm i -g sass@latest
         -   `npm i -D typescript@latest`
         -   `npm i -D @types/react@latest @types/react-dom@latest @types/node@latest`
         -   `npx tsc@latest` [#](https://stackoverflow.com/a/54053816/11104449)
-    2.  [**Tailwind CSS**](https://tailwindcss.com/docs/guides/create-react-app)
+    1.  [**Tailwind CSS**](https://tailwindcss.com/docs/guides/create-react-app)
         -   `npm i -D tailwindcss@latest`
         -   `npx tailwindcss@latest init` (not needed as **Next.js** ships with a **Tailwind CSS** config file by default)
-    3.  [**ESLint**](https://eslint.org/) & [**Prettier**](https://prettier.io/)
+    1.  [**ESLint**](https://eslint.org/) & [**Prettier**](https://prettier.io/)
         -   `npm i -D eslint@latest eslint-config-eslint@latest prettier@latest eslint-config-prettier@latest` [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897594_66694306) · [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897952_66694306) · [#](https://prettier.io/docs/en/install.html#eslint-and-other-linters) · [#](https://www.imaginarycloud.com/blog/how-to-configure-eslint-prettier-in-react/) · [#](https://github.com/eslint/eslint/tree/main/packages/eslint-config-eslint#installation) · [#](https://github.com/prettier/eslint-config-prettier#eslint-config-prettier)
 
         **NOTE¹**: *Neither* the `npx eslint --init` initializer command *nor* the `npm init @eslint/config` quick start one that allows you to install and configure **ESLint** should be used in this context as **Next.js** already ships with its own **ESLint** config file by default.<br>
