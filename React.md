@@ -27,7 +27,7 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
         -   `npm i -D eslint@latest eslint-config-eslint@latest prettier@latest eslint-config-prettier@latest` [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897594_66694306) · [#](https://stackoverflow.com/questions/66694306/any-downsides-to-installing-eslint-globally#comment117897952_66694306) · [#](https://prettier.io/docs/en/install.html#eslint-and-other-linters) · [#](https://www.imaginarycloud.com/blog/how-to-configure-eslint-prettier-in-react/) · [#](https://github.com/eslint/eslint/tree/main/packages/eslint-config-eslint#installation) · [#](https://github.com/prettier/eslint-config-prettier#eslint-config-prettier)
 
         **NOTE¹:** *Neither* the `npx eslint --init` initializer command *nor* the `npm init @eslint/config` quick start one that allows you to install and configure **ESLint** should be used in this context as **Next.js** already ships with its own **ESLint** config file by default.<br>
-        **NOTE²:** The [**eslint-config-prettier**](https://github.com/prettier/eslint-config-prettier) lets you use your favorite shareable config without letting its stylistic choices get in the way when using **Prettier**. Note that this config *only* turns rules *off*, so it only makes sense using it together with some other config.
+        **NOTE²:** The [**eslint-config-prettier**](https://github.com/prettier/eslint-config-prettier) lets you use your favorite shareable config without letting its stylistic choices get in the way when using **Prettier**. Notice that this config *only* turns rules *off*, so it only makes sense using it together with some other config.
 4.  "When working with **Redux** and **React**, you *will want* to install and use **React Redux** (`react-redux`) to get it working better with **React**." [#](https://stackoverflow.com/a/67451143/11104449)
 -   In the terminal, navigate to the project folder (`cd <my-app>`).
 -   `npm i @reduxjs/toolkit@latest react-redux@latest` [#](https://redux-toolkit.js.org/tutorials/quick-start#install-redux-toolkit-and-react-redux)
@@ -51,7 +51,7 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 -   Inside a component folder (e.g., `Header`), create a new file named `Header.scss`
 -   Write your **Sass** styling rules in this file
 -   Import the **Sass** file into your component file using import `./Header.scss`
--   The **Sass** styles will be automatically compiled into CSS by `Create React App`
+-   The **Sass** styles will be automatically compiled into CSS by `Create Next App`
 
 
 ***
