@@ -36,7 +36,7 @@ npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-
 6.  Create a basic folder structure.
 -   In the `src` folder of your project, create a new folder named components.
 -   Inside the components folder, create a new folder for each component you want to create (e.g., `Header`, `Footer`, `Portfolio`).
-7.  Create your first component.
+7.  Create your first (component)[https://react.dev/reference/react-dom/components].
 -   Inside one of your component folders (e.g., `Header`), create a new file named `Header.js`.
 -   Add the necessary **React** and **Redux** imports at the top of the file.
 -   Create a functional component that returns some JSX (e.g., a header element).
