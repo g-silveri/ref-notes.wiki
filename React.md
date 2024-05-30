@@ -22,7 +22,7 @@ npm i -g sass@latest
 
 1.  Download and install the *latest* version of **Node.js** from the [official website](https://nodejs.org/en/).
 
-2.  Create a new app using the full-stack **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)** **React** framework. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
+2.  Create a new app using the full-stack **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)** [**React**](https://react.dev/) framework. [#](https://dev.to/rakumairu/next-js-typescript-tailwindcss-boilerplate-leo)
 -   `npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app>` [#](https://nextjs.org/docs/app/api-reference/create-next-app#non-interactive) · [#](https://sentry.io/answers/difference-between-npm-and-npx-in-javascript/)
 
 3.  Install base dependencies:
@@ -45,7 +45,7 @@ npm i -g sass@latest
 
     **NOTE**: "When working with **Redux** and **React**, you *will want* to install and use [**React Redux**](https://react-redux.js.org/) (`react-redux`) to get it working better with **React**." [#](https://stackoverflow.com/a/67451143/11104449)
 
-5.  Install **[Sass](https://sass-lang.com/)** support for **[Create Next App](https://nextjs.org/docs/api-reference/create-next-app)**:
+5.  Install **[Sass](https://sass-lang.com/)** support for **Create Next App**:
 -   `npm i -g sass@latest` ([installation methods list](https://sass-lang.com/install))
 
 6.  Create a basic folder structure:
