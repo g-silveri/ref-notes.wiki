@@ -6,7 +6,7 @@
 
 ### Table of contents
 
-- [Primitive types](./#primitiveTypes)
+- [Primitive types](./javascript/#primitiveTypes)
 
 ***
 
