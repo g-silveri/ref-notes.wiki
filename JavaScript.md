@@ -6,7 +6,7 @@
 
 ### Table of contents
 
-- [Primitive types](./#primitive-types1)
+- [Primitive types](./#primitive-types-1)
 
 ***
 
