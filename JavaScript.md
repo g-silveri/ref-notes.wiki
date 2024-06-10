@@ -6,12 +6,12 @@
 
 ### Table of contents
 
-- [Primitive types](./#primitive-types)
+- [Primitive types](./#primitive-types1)
 
 ***
 
 <details>
-  <summary>Primitive types</summary>
+  <summary>[Primitive types](primitive-types)</summary>
   <br>
 
   Content
