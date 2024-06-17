@@ -39,7 +39,8 @@ Make Wiki navbar
 
 ## Grammar
 
-[#](https://cmosshoptalk.com/2023/04/11/i-e-e-g-etc/)
+-   Commas are placed before "etc." in all cases and after it only when it is not the last word before a period.
+    [#](https://cmosshoptalk.com/2023/04/11/i-e-e-g-etc/)
 
 
 ## Line breaks
@@ -50,20 +51,50 @@ Make Wiki navbar
 
 ## Empty lines
 
--   **No (0) lines** between list items.
--   **One (1) line** between titles and content blocks (paragraphs, lists etc.) within the same topic.
+-   *No (0) lines* <ins>between</ins> **LIST ITEMS**.
+-   *One (1) line* <ins>between</ins> **TITLES** and **CONTENT BLOCKS** (**headings, paragraphs, lists, etc.**) *within the same topic*.
     [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
--   **Two (2) lines** between topics.
+-   *Two (2) lines* <ins>between</ins> **TOPICS**.
 
 
 ## Lists
 
-Indent wrapped text according to the nesting level for consistency
-([#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing))
-and prefer the colloquial style:<br>
-"If each listed item has complete sentences within it, then you will place a period at the end of each list item."
-[#](https://pressbooks.bccampus.ca/technicalwriting/chapter/lists/) · [#](https://google.github.io/styleguide/docguide/style.html#lists)
+Indent wrapped text according to the nesting level for consistency and prefer the colloquial style:
+[#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing)<br>
+"If each listed item has complete sentences within it, then you will place a period at the end of each list item.<br>
+If you have a simple bullet list, you may omit the final period."
+[#](https://pressbooks.bccampus.ca/technicalwriting/chapter/lists/) · [#](https://google.github.io/styleguide/docguide/style.html#lists)<br>
+"When nesting lists, use a 4 space indent for both numbered and bulleted lists"<br>
+"However, when lists are small, not nested, and a single line, one space can suffice for both kinds of lists"
+[#](https://google.github.io/styleguide/docguide/style.html#nested-list-spacing)
 
 -   First level (**-**)
     +   Second level (**+**)
         * Third level (__*__)
+
+
+## Collapse
+
+```
+<details>
+  <summary>
+    <h3><em>SHOW</em></h3>
+  </summary>
+  <br>
+
+  <details>
+    <summary>
+      <b>Number</b>
+    </summary>
+  <br>
+
+  Content
+
+  <br>
+  </details>
+
+  Content
+
+  <br>
+</details>
+```
