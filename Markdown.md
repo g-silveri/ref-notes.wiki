@@ -19,11 +19,11 @@ Wiki navbar
 
 ## Block titles
 
-- Capitalize *only* the sentence's first letter and proper nouns, according to the [CMOS](https://www.chicagomanualofstyle.org/home.html) [sentence style](https://txwes.libguides.com/c.php?g=571755&p=6310521). [#](https://capitalizemytitle.com/style/Chicago/)
-- Use *italics* for emphasis and title citations (*delimiters not included*) — <ins>personal preference</ins>. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
-- "Prefer spacing after `#` and newlines before and after." [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
-- No boldface.
-- No period.
+-   Capitalize *only* the sentence's first letter and proper nouns, according to the [CMOS](https://www.chicagomanualofstyle.org/home.html) [sentence style](https://txwes.libguides.com/c.php?g=571755&p=6310521). [#](https://capitalizemytitle.com/style/Chicago/)
+-   Use *italics* for emphasis and title citations (*delimiters not included*) — <ins>personal preference</ins>. [#](https://www.grammarbook.com/blog/quotation-marks/titles-of-books-plays-articles-etc-underline-italicize-use-quotation-marks/)
+-   "Prefer spacing after `#` and newlines before and after." [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
+-   No boldface.
+-   No period.
 
 
 ## Grammar
@@ -33,14 +33,14 @@ Wiki navbar
 
 ## Line breaks
 
-- For the sake of compatibility and readability, use the `<br>` HTML tag at the end of the line (*omit the self-closing slash*). [#](https://www.markdownguide.org/basic-syntax/#line-break-best-practices)
+-   For the sake of compatibility and readability, use the `<br>` HTML tag at the end of the line (*omit the self-closing slash*). [#](https://www.markdownguide.org/basic-syntax/#line-break-best-practices)
 
 
 ## Empty lines
 
-- **No (0) lines** between list items.
-- **One (1) line** between titles and content blocks (paragraphs, lists etc.) within the same topic. [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
-- **Two (2) lines** between topics.
+-   **No (0) lines** between list items.
+-   **One (1) line** between titles and content blocks (paragraphs, lists etc.) within the same topic. [#](https://google.github.io/styleguide/docguide/style.html#add-spacing-to-headings)
+-   **Two (2) lines** between topics.
 
 
 ## Lists
