@@ -1,68 +1,3 @@
-<details>
-  <summary>
-    <h3><em>Collapsible Title 1st Level</em></h3>
-  </summary>
-  <br>
-
-  Collapsible Content 1st Level
-
-  ***
-
-  <br>
-  <details>
-    <summary>
-      <b>Collapsible Subtitle 1st Level</b>
-    </summary>
-  <br>
-
-  Collapsible Subcontent 1st Level
-
-  <br>
-
-  ***
-
-  <details>
-    <summary>
-      <em>Collapsible Subtitle 2nd Level</em>
-    </summary>
-  <br>
-
-  Collapsible Subcontent 2nd Level
-
-  ***
-
-  <br>
-  </details>
-  <br>
-
-  Collapsible Subcontent 1st Level
-
-  ***
-
-  <br>
-  </details>
-
-  <details>
-    <summary>
-      <b>Collapsible Subtitle 1st Level</b>
-    </summary>
-  <br>
-
-  Collapsible Subcontent 1st Level
-
-  ***
-
-  <br>
-  </details>
-  <br>
-
-  Collapsible Content 1st Level
-
-  <br>
-</details>
-
-
-
 # Writing style guide
 
 References:
@@ -143,35 +78,62 @@ If you have a simple bullet list, you may omit the final period."
 ```
 <details>
   <summary>
-    <h3><em>Collapse Title 1st Level</em></h3>
+    <h3><em>Collapsible Title 1st Level</em></h3> [0]
   </summary>
   <br>
 
-  Collapse Content 1st Level
+  Collapsible Content 1st Level [0]
+
+  ***
 
   <details>
     <summary>
-      <b>Collapse Subtitle 1st Level</b>
+      <b>Collapsible Subtitle 1st Level</b> [1]
     </summary>
-  <br>
 
-  Collapse Subcontent 1st Level
+  Collapsible Subcontent 1st Level [1]
 
   <details>
-    <summary>Collapse Subtitle 2nd Level</summary>
-  <br>
+    <summary>
+      <em>Collapsible Subtitle 2nd Level</em> [2]
+    </summary>
 
-  Collapse Subcontent 2nd Level
+  Collapsible Subcontent 2nd Level [2]
+
+  </details>
+
+  <sub>Collapsible Subcontent 1st Level</sub> [1]
+
+  ***
 
   <br>
   </details>
 
-  Collapse Subcontent 1st Level
+  <details>
+    <summary>
+      <b>Collapsible Subtitle 1st Level</b> [3]
+    </summary>
+
+  Collapsible Subcontent 1st Level [3]
+
+  ***
 
   <br>
   </details>
 
-  Collapse Content 1st Level
+  <details>
+    <summary>
+      <b>Collapsible Subtitle 1st Level</b> [4]
+    </summary>
+
+  Collapsible Subcontent 1st Level [4]
+
+  ***
+
+  <br>
+  </details>
+
+  <sub>Collapsible Content 1st Level</sub> [0]
 
   <br>
 </details>
