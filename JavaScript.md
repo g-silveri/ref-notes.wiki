@@ -117,7 +117,7 @@
   <br>
   </details>
 
-  <sub>**NOTE***: *Symbol* and *BigInt* are hardly ever used.</sub>
+  <sub>**NOTE***: *Symbol* and *BigInt* are <b>not</b> commonly used in everyday coding.</sub>
 
   <br>
 </details>
