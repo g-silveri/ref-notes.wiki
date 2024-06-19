@@ -1,6 +1,6 @@
 # Overview
 
-## Make a boilerplate using some of the most currently relevant technologies (*TypeScript*, *Sass*, *Tailwind CSS*, *ESLint*, *React*, *Next.js*, and *Redux Toolkit*)
+## Key concepts, best practices, and core skills
 
 ***
 
