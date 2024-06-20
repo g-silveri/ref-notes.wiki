@@ -17,7 +17,8 @@
   </summary>
   <br>
 
-  Primitive types content
+  Primitive types content.
+  Are they data types? What is data?
 
   ***
 
@@ -74,7 +75,7 @@
       <b>Null</b>
     </summary>
 
-  Null subcontent
+  `null` represents the intentional absence of a value and must be explicitly assigned to a variable.
 
   ***
 
@@ -86,7 +87,12 @@
       <b>Undefined</b>
     </summary>
 
-  Undefined subcontent
+  `undefined` indicates a variable that has been declared but has not yet been assigned a value.
+
+  ```
+  let color;
+  console.log(color); // undefined
+  ```
 
   ***
 
