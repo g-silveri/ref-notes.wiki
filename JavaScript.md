@@ -106,7 +106,7 @@
       <b>Symbol*</b>
     </summary>
 
-  Symbol* subcontent
+  A primitive data type in **JavaScript** used to create unique identifiers for object properties.
 
   ***
 
@@ -118,7 +118,7 @@
       <b>BigInt*</b>
     </summary>
 
-  BigInt* subcontent
+  A primitive data type in **JavaScript** for handling arbitrarily large integers.
 
   ***
 
@@ -138,7 +138,7 @@
   </summary>
   <br>
 
-  **JavaScript** is known for its *object-oriented nature* and treats most things as *objects*.<br>
+  **JavaScript** is built around the concept of *object-orientation* and therefore *objects* are its **cornerstone**.<br>
   [Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
   consist of key-value pairs used to organize data and functions.
 
