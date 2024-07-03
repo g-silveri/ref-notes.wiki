@@ -2,6 +2,11 @@
 
 ## Key concepts, best practices, and core skills
 
+**JavaScript** is built around the concept of *object-orientation* and therefore **objects** are its <em>cornerstone</em>.<br>
+[Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
+consist of key-value pairs (called *properties*) used to organize data and functions.
+
+
 ***
 
 ### Table of contents
@@ -9,6 +14,7 @@
 -   [Primitive types](./JavaScript#primitive-types-1)
 
 ***
+
 
 [Primitive types](./JavaScript#primitive-types)
 <details>
@@ -138,9 +144,9 @@
   </summary>
   <br>
 
-  **JavaScript** is built around the concept of *object-orientation* and therefore *objects* are its **cornerstone**.<br>
-  [Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
-  consist of key-value pairs used to organize data and functions.
+  An **object** is a <em>data structure that contains properties</em>, each defined by a key-value pair (referred to as *properties*).<br>
+  These properties define the object's structure and store its data.<br>
+  Each key uniquely identifies a value within the object.
 
   ```
   let person = {
