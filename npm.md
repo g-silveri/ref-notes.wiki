@@ -38,6 +38,9 @@ The `create-` prefix is specific to certain packages or templates, such as `crea
 
 ## Command Line Flags
 
+`npm install npm@latest -g` - updates npm [#](https://www.geeksforgeeks.org/how-to-update-npm/)
+`npm update -g` - update all globally installed packages
+
 [List](https://docs.npmjs.com/cli/v9/using-npm/config)
 [#](https://stackoverflow.com/questions/22891211/what-is-the-difference-between-save-and-save-dev/31358981#31358981) · [#](https://stackoverflow.com/questions/22891211/what-is-the-difference-between-save-and-save-dev/31358981#comment73145201_31358981)
 
