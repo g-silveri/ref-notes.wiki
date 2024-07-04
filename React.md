@@ -5,6 +5,13 @@
 ### Complete command
 
 ```
+npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm portfolio &&
+cd portfolio &&
+npm install -D prettier eslint-config-prettier &&
+npm install @reduxjs/toolkit react-redux
+```
+
+```
 npx create-next-app@latest --ts --tailwind --eslint --no-src-dir --app --import-alias --use-npm <my-app> &&
 npm i -D typescript@latest &&
 npm i -D @types/react@latest @types/react-dom@latest @types/node@latest &&
