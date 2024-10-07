@@ -75,68 +75,75 @@ If you have a simple bullet list, you may omit the final period."
         * Third level (__*__)
 
 
-## Collapse
-
-```
 <details>
   <summary>
-    <h3><em>Collapsible Title 1st Level</em></h3> [0]
+    <h2>Collapse</h2>
   </summary>
   <br>
 
-  Collapsible Content 1st Level [0]
-
-  ***
-
+  ```
   <details>
     <summary>
-      <b>Collapsible Subtitle 1st Level</b> [1]
+      <h3><em>Collapsible Title 1st Level</em></h3> [0]
     </summary>
-
-  Collapsible Subcontent 1st Level [1]
-
-  <details>
-    <summary>
-      <em>Collapsible Subtitle 2nd Level</em> [2]
-    </summary>
-
-  Collapsible Subcontent 2nd Level [2]
-
+    <br>
+  
+    Collapsible Content 1st Level [0]
+  
+    ***
+  
+    <details>
+      <summary>
+        <b>Collapsible Subtitle 1st Level</b> [1]
+      </summary>
+  
+    Collapsible Subcontent 1st Level [1]
+  
+    <details>
+      <summary>
+        <em>Collapsible Subtitle 2nd Level</em> [2]
+      </summary>
+  
+    Collapsible Subcontent 2nd Level [2]
+  
+    </details>
+  
+    <sub>Collapsible Subcontent 1st Level</sub> [1]
+  
+    ***
+  
+    <br>
+    </details>
+  
+    <details>
+      <summary>
+        <b>Collapsible Subtitle 1st Level</b> [3]
+      </summary>
+  
+    Collapsible Subcontent 1st Level [3]
+  
+    ***
+  
+    <br>
+    </details>
+  
+    <details>
+      <summary>
+        <b>Collapsible Subtitle 1st Level</b> [4]
+      </summary>
+  
+    Collapsible Subcontent 1st Level [4]
+  
+    ***
+  
+    <br>
+    </details>
+  
+    <sub>Collapsible Content 1st Level</sub> [0]
+  
+    <br>
   </details>
-
-  <sub>Collapsible Subcontent 1st Level</sub> [1]
-
-  ***
-
-  <br>
-  </details>
-
-  <details>
-    <summary>
-      <b>Collapsible Subtitle 1st Level</b> [3]
-    </summary>
-
-  Collapsible Subcontent 1st Level [3]
-
-  ***
-
-  <br>
-  </details>
-
-  <details>
-    <summary>
-      <b>Collapsible Subtitle 1st Level</b> [4]
-    </summary>
-
-  Collapsible Subcontent 1st Level [4]
-
-  ***
-
-  <br>
-  </details>
-
-  <sub>Collapsible Content 1st Level</sub> [0]
+  ```
 
   <br>
 </details>
-```
