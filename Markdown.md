@@ -104,8 +104,10 @@ Here are some of the most prominent languages and identifiers you can use for sy
 
 Example:
 
-```example
-code
+```
+    ```example
+    code
+    ```
 ```
 
 Using these labels in triple backticks will apply the correct syntax highlighting for each language.
