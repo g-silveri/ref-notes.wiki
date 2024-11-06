@@ -75,6 +75,42 @@ If you have a simple bullet list, you may omit the final period."
         * Third level (__*__)
 
 
+## Code block language highlighting
+
+Here are some of the most prominent languages and identifiers you can use for syntax highlighting in Markdown code blocks:
+
+-   **PowerShell** - `powershell`
+-   **Windows Command Prompt** - `cmd`, `bat`
+-   **JavaScript** – `js`, `javascript`
+-   **Python** – `python`
+-   **Bash/Shell** – `bash`, `sh`, `shell`
+-   **Zsh** – `zsh`
+-   **TypeScript** – `ts`, `typescript`
+-   **JSON** – `json`
+-   **HTML** – `html`
+-   **CSS** – `css`
+-   **Sass/SCSS** – `sass`, `scss`
+-   **PHP** – `php`
+-   **SQL** – `sql`
+-   **YAML** – `yaml`, `yml`
+-   **Dockerfile** – `dockerfile`
+-   **Markdown** – `md`, `markdown`
+-   **Ruby** – `ruby`
+-   **C++** – `cpp`, `c++`
+-   **C#** – `csharp`, `cs`
+-   **Java** – `java`
+-   **Go** – `go`
+-   **Swift** – `swift`
+
+Example:
+
+```example
+code
+```
+
+Using these labels in triple backticks will apply the correct syntax highlighting for each language.
+
+
 <details>
   <summary>
     <h2>Collapse</h2>
