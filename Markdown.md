@@ -1,7 +1,21 @@
+| foo | bar |
+| --- | --- |
+| baz | bim |
+
+Here is a simple footnote[^1].
+
+A footnote can also have multiple lines[^2].
+
+[^1]: My reference.
+
+[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
+  This is a second line.
+
 # Writing style guide
 
 References:
-[Google's Styleguide](https://google.github.io/styleguide/docguide/style.html) ·
+[GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) ·
+[Google Style Guide](https://google.github.io/styleguide/docguide/style.html) ·
 [The Markdown Guide](https://www.markdownguide.org/cheat-sheet/) ·
 [John MacFarlane's CommonMark Spec](https://spec.commonmark.org/current/)
 
@@ -74,8 +88,24 @@ If you have a simple bullet list, you may omit the final period."
     +   Second level (**+**)
         * Third level (__*__)
 
+```html
+<!-- This content will not appear in the rendered Markdown -->
+```
 
-## Code block language highlighting
+
+[Images](https://docs.github.com/en/enterprise-cloud@latest/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images)
+
+You can display an image by adding ! and wrapping the alt text in [ ]. Alt text is a short text equivalent of the information in the image. Then, wrap the link for the image in parentheses ().
+
+![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://myoctocat.com/assets/images/base-octocat.svg)
+
+
+[Uploading assets](https://docs.github.com/en/enterprise-cloud@latest/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#uploading-assets)
+
+You can upload assets like images by dragging and dropping, selecting from a file browser, or pasting. You can upload assets to issues, pull requests, comments, and .md files in your repository.
+
+
+## Code block highlights
 
 Here are some of the most prominent languages and identifiers you can use for syntax highlighting in Markdown code blocks:
 
@@ -115,9 +145,29 @@ Example:
 Using these labels in triple backticks will apply the correct syntax highlighting for each language.
 
 
+## Blockquote highlights
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
+
+> <sub>Doesn't work if nested inside other elements.</sub> [#](https://github.com/orgs/community/discussions/16925#discussioncomment-10949202)
+
+
 <details>
   <summary>
-    <h2>Collapse</h2>
+    <h2>Collapse multilevel structure</h2>
   </summary>
   <br>
 
