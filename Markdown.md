@@ -79,33 +79,35 @@ If you have a simple bullet list, you may omit the final period."
 
 Here are some of the most prominent languages and identifiers you can use for syntax highlighting in Markdown code blocks:
 
--   **PowerShell** - `powershell`
+-   **Plain text**             - `plaintext`
+-   **Environment variables**  - `env`
+-   **JavaScript**             - `js`, `javascript`
+-   **TypeScript**             - `ts`, `typescript`
+-   **JSON**                   - `json`
+-   **HTML**                   - `html`
+-   **CSS**                    - `css`
+-   **Sass/SCSS**              - `sass`, `scss`
+-   **Markdown**               - `md`, `markdown`
+-   **YAML**                   - `yaml`, `yml`
+-   **Dockerfile**             - `dockerfile`
+-   **Bash/Shell**             - `bash`, `sh`, `shell`
+-   **Zsh**                    - `zsh`
+-   **PowerShell**             - `powershell`
 -   **Windows Command Prompt** - `cmd`, `bat`
--   **JavaScript** – `js`, `javascript`
--   **Python** – `python`
--   **Bash/Shell** – `bash`, `sh`, `shell`
--   **Zsh** – `zsh`
--   **TypeScript** – `ts`, `typescript`
--   **JSON** – `json`
--   **HTML** – `html`
--   **CSS** – `css`
--   **Sass/SCSS** – `sass`, `scss`
--   **PHP** – `php`
--   **SQL** – `sql`
--   **YAML** – `yaml`, `yml`
--   **Dockerfile** – `dockerfile`
--   **Markdown** – `md`, `markdown`
--   **Ruby** – `ruby`
--   **C++** – `cpp`, `c++`
--   **C#** – `csharp`, `cs`
--   **Java** – `java`
--   **Go** – `go`
--   **Swift** – `swift`
+-   **Python**                 - `python`
+-   **PHP**                    - `php`
+-   **SQL**                    - `sql`
+-   **Ruby**                   - `ruby`
+-   **C++**                    - `cpp`, `c++`
+-   **C#**                     - `cs`, `csharp`
+-   **Java**                   - `java`
+-   **Go**                     - `go`
+-   **Swift**                  - `swift`
 
 Example:
 
 ```
-    ```example
+    ```identifier
     code
     ```
 ```
