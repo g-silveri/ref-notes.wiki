@@ -1,3 +1,10 @@
+<<<<<<< HEAD
+Your changes here
+=======
+Their changes here
+>>>>>>> branch-name
+
+
 The following command will delete all remote-tracking branches that are not called "upstream/main", "upstream/HEAD", "origin/main" and "origin/HEAD" and set "upstream/main" as the only remote-tracking branch:
 git branch -r | grep -v -E 'upstream/main$|upstream/HEAD$|origin/main$|origin/HEAD$' | xargs git branch -r -d && git config --replace-all remote.upstream.fetch +refs/heads/main:refs/remotes/upstream/main
 
@@ -7,7 +14,7 @@ git tag -d $(git tag -l) && git config remote.upstream.tagopt --no-tags
 
 
 
-### What’s the difference between Git and GitHub?
+### What's the difference between Git and GitHub?
 Simply put, Git is a version control system that lets you manage and keep track of your source code history. GitHub is a cloud-based hosting service that lets you manage Git repositories. If you have open-source projects that use Git, then GitHub is designed to help you better manage them.
 
 ***
