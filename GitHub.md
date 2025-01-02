@@ -1,4 +1,4 @@
-
+git reset --soft
 
 
 <<<<<<< HEAD
