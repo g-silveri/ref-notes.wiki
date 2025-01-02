@@ -1,7 +1,7 @@
 git reset --soft
 
 
-<<<<<<< HEAD
+<<<<<<< HEAD<br>
 Your changes here
 =======
 Their changes here
