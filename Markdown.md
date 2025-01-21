@@ -2,6 +2,9 @@
 | --- | --- |
 | baz | bim |
 
+> [!NOTE]
+> <sub>Only use "---" under the header row to define the table structure.</sub>
+
 Here is a simple footnote[^1].
 
 A footnote can also have multiple lines[^2].
