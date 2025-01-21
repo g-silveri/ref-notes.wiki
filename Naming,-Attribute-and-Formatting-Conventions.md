@@ -1,28 +1,28 @@
 ```html
 <body class="fx_load">
-	<div className="cont_structure container-fluid">
-		<div className="grid_wrap">
-			<div className="page_partial">
-				<div className="cont_space_1">
-					<div className="cont_mw_1">
-						<section class="section_wrapper">
-							<div class="block_cont">
-								<div class="block_wrapper">
-									<div class="group_cont">
-										<h1 class="el_title">Title of the element.</h1>
-										<h2 class="el_abstract">Brief summary or description.</h2>
-										<h3 class="el_subtitle">Subtitle of the element.</h3>
-										<p class="el_body">Main content goes here.</p>
-										<span class="el_txt">Secondary content goes here.</span>
-									</div>
-								</div>
-							</div>
-						</section>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+  <div className="cont_structure container-fluid">
+    <div className="grid_wrap">
+      <div className="page_partial">
+        <div className="cont_space_1">
+          <div className="cont_mw_1">
+            <section class="section_wrapper">
+              <div class="block_cont">
+                <div class="block_wrapper">
+                  <div class="group_cont">
+                    <h1 class="el_title">Title of the element.</h1>
+                    <h2 class="el_abstract">Brief summary or description.</h2>
+                    <h3 class="el_subtitle">Subtitle of the element.</h3>
+                    <p class="el_body">Main content goes here.</p>
+                    <span class="el_txt">Secondary content goes here.</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </body>
 ```
 
