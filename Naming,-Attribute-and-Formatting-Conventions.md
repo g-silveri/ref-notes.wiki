@@ -10,8 +10,8 @@
                 <div class="block_wrapper">
                   <div class="group_cont">
                     <h1 class="el_title">Title of the element.</h1>
-                    <h2 class="el_abstract">Brief summary or description.</h2>
-                    <h3 class="el_subtitle">Subtitle of the element.</h3>
+                    <h2 class="el_abs">Brief summary or description.</h2>
+                    <h3 class="el_sub">Subtitle of the element.</h3>
                     <p class="el_body">Main content goes here.</p>
                     <span class="el_txt">Secondary content goes here.</span>
                   </div>
