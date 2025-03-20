@@ -67,3 +67,17 @@ Dependency releases:
 
 Bump x from x.x.x to x.x.x.
 Bump version to x.x.x.
+
+
+
+##SemVer
+
+The range is set in `package.json` under `dependencies` or `devDependencies`. It follows **semantic versioning** (`semver`) rules:
+
+- `^1.2.3` → Allows updates within the same **major version** (e.g., `1.2.4`, `1.3.0`, but not `2.0.0`).
+- `~1.2.3` → Allows updates within the same **minor version** (e.g., `1.2.4`, but not `1.3.0`).
+- `1.2.3` → **Exact version**, no updates unless manually changed.
+- `*` → Allows **any version**.
+- `>=1.2.3` → Allows updates to **any newer version**.
+
+You can check and modify it in `package.json`.	
