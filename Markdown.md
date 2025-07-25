@@ -1,3 +1,12 @@
+| Context | Style | Example |
+| ------- | ----- | ------- |
+| Variables | Explanatory (present) | // Minimum font size for mobile |
+| Functions / Mixins | Imperative | // Calculate scaling ratio |
+| Inside Functions / Mixins | Imperative | // Normalize input |
+| Config / Settings Blocks | Imperative or Explanatory | // Set internal values / // Defines mobile range |
+
+
+
 | foo | bar |
 | --- | --- |
 | baz | bim |
