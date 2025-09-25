@@ -7,6 +7,7 @@
 ### Commands
 
 Update all installed apps, accepting all necessary agreements:
+
 ```cmd
 winget upgrade --all --include-unknown --accept-source-agreements --accept-package-agreements
 ```
@@ -28,7 +29,9 @@ Restore Windows system integrity without losing data (non-destructive repair com
 1.  Re-register built-in apps (fixes broken UWP apps)
 
     ```powershell
-    Get-AppxPackage -AllUsers | ForEach {
+    Get-AppxPackage -AllUsers | Where-Object {
+        Test-Path "$($_.InstallLocation)\AppXManifest.xml"
+    } | ForEach-Object {
         Add-AppxPackage -DisableDevelopmentMode -Register "$($_.InstallLocation)\AppXManifest.xml"
     }
     ```
